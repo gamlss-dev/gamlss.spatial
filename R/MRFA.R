@@ -84,7 +84,7 @@ if (any(is.na(weights))) weights[is.na(weights)] <- 0
 if (is.null(k)) k <- factor(levels(x),levels=levels(x)) # default knots = all regions are in the data
   #the line above can change the order of the precision matrix
 else{
-    if (is(area=="character"))   k <- as.factor(k)
+    if (is(area, "character")) k <- as.factor(k)
     if (!(is(k,"character")||is(k,"factor"))) 
       stop("area must be a factor or a chacacter vector")
     }
